@@ -7,6 +7,7 @@ const PROJECTS = [
     date: "Oct 2024–2025",
     description: "Built a comprehensive platform for local businesses featuring location-based search and flexible delivery management systems.",
     tags: ["ASP.NET Core MVC", "C#", "SQL Server", "Web API"],
+    github: "https://github.com/farhanadbm1/MultiVendor.git",
     featured: true
   },
   {
@@ -14,31 +15,58 @@ const PROJECTS = [
     date: "Feb–May 2025",
     description: "A complete end-to-end solution for managing training programs with a robust backend and modern interactive frontend.",
     tags: [".NET Core Web API", "React", "Redux", "Next.js"],
+    github: "https://github.com/farhanadbm1/TrainTrackFrontend.git",
+    githubBackend: "https://github.com/farhanadbm1/TrainTrackAPI.git",
     featured: true
   },
   {
     title: "Hospital Management System",
     date: "Feb–May 2025",
     description: "Backend APIs handling patient records, doctor scheduling, and complex billing systems, integrated with RESTful services.",
-    tags: ["ASP.NET Core", "SQL Server", "Web API"]
+    tags: ["ASP.NET Core", "SQL Server", "Web API"],
+    github: "https://github.com/farhanadbm1/HospitalMAnagementSystem.git"
   },
   {
     title: "Stock Market API",
     date: "Jan–Jun 2025",
     description: "A robust stock management API built with Entity Framework Core, fully documented using Swagger for easy consumption.",
-    tags: ["ASP.NET Core", "EF Core", "Swagger"]
+    tags: ["ASP.NET Core", "EF Core", "Swagger"],
+    github: "https://github.com/farhanadbm1/Stock-Market.git"
   },
   {
     title: "OCR Mobile App",
     date: "Sep–Dec 2022",
     description: "Mobile application capable of accurate text recognition from images leveraging Google's ML Kit.",
-    tags: ["Java", "Google ML Kit"]
+    tags: ["Java", "Google ML Kit"],
+    github: "https://github.com/farhanadbm1/OCR-google-ML-kit-.git"
   },
   {
     title: "Safe Deposit System",
     date: "May–Jun 2023",
     description: "Secure banking deposit management system built for reliability and precise financial tracking.",
-    tags: ["PHP", "MySQL", "XAMPP"]
+    tags: ["PHP", "MySQL", "XAMPP"],
+    github: "https://github.com/farhanadbm1/Safe-Deposite-System.git"
+  },
+  {
+    title: "E-Commerce Website",
+    date: "Mar–Jun 2022",
+    description: "Full e-commerce website with product listings and integrated payment system built on WordPress.",
+    tags: ["WordPress"],
+    github: "https://github.com/farhanadbm1/Ecommerce--wordpress.git"
+  },
+  {
+    title: "Travel Guide Web App",
+    date: "Apr–Jul 2022",
+    description: "Tourist guide website for Bangladesh helping visitors discover destinations using a dynamic web stack.",
+    tags: ["HTML", "CSS", "PHP", "MySQL"],
+    github: "https://github.com/farhanadbm1/Travel-Guide.git"
+  },
+  {
+    title: "Portfolio Website",
+    date: "Nov 2023",
+    description: "Personal portfolio with an authentication system showcasing projects and skills.",
+    tags: ["HTML", "CSS", "JavaScript", "MySQL"],
+    github: "https://github.com/farhanadbm1/Portfolio.git"
   }
 ];
 
@@ -64,9 +92,17 @@ export function Projects() {
                   <div className="text-xs font-mono text-primary bg-primary/10 px-2 py-1 rounded">
                     {project.date}
                   </div>
-                  <a href="#" className="text-muted-foreground hover:text-white transition-colors" aria-label="View Github">
-                    <Github size={20} />
-                  </a>
+                  <div className="flex gap-2">
+                    <a href={project.github} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-white transition-colors" aria-label="View on GitHub">
+                      <Github size={20} />
+                    </a>
+                    {project.githubBackend && (
+                      <a href={project.githubBackend} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-white transition-colors text-xs font-mono flex items-center gap-1" aria-label="View Backend on GitHub">
+                        <Github size={16} />
+                        <span>API</span>
+                      </a>
+                    )}
+                  </div>
                 </div>
                 
                 <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-primary transition-colors">
