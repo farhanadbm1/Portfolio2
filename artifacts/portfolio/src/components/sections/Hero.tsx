@@ -70,7 +70,7 @@ export function Hero() {
             </a>
             
             <a 
-              href="https://github.com/farhanajesmin" 
+              href="https://github.com/farhanadbm1" 
               target="_blank" 
               rel="noopener noreferrer"
               className="group flex items-center justify-center gap-2 bg-white/5 text-white border border-white/10 px-8 py-4 rounded-full font-medium transition-all hover:bg-white/10 hover:border-white/20 active:scale-95"
